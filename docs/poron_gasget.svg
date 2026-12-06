@@ -1,0 +1,130 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-1 -1 401 191">
+  <rect x="-1" y="-1" width="401" height="191" fill="#eee" stroke="none" rx="10" />
+  <defs>
+    <pattern id="top-pattern" width="10" height="10" patternUnits="userSpaceOnUse">
+      <rect fill="#FFD2EC" width="10" height="10" />
+      <line x1="0" y1="0" x2="10" y2="5" />
+      <line x1="0" y1="5" x2="10" y2="10" />
+    </pattern>
+    <pattern id="plate-pattern" width="10" height="10" patternUnits="userSpaceOnUse">
+      <rect fill="#FFD7B0" width="10" height="10" />
+      <line x1="0" y1="0" x2="5" y2="10" />
+      <line x1="5" y1="0" x2="10" y2="10" />
+    </pattern>
+    <pattern id="foam-p-pattern" width="10" height="10" patternUnits="userSpaceOnUse">
+      <rect fill="#bbbbbb" width="10" height="10" />
+      <circle cx="2" cy="2" r="2" />
+      <circle cx="7" cy="7" r="2" />
+    </pattern>
+    <pattern id="pcb-pattern" width="10" height="10" patternUnits="userSpaceOnUse">
+      <rect fill="#0D973A" width="10" height="10" />
+      <line x1="0" y1="5" x2="10" y2="0" />
+      <line x1="0" y1="10" x2="10" y2="5" />
+    </pattern>
+    <pattern id="foam-b-pattern" width="10" height="10" patternUnits="userSpaceOnUse">
+      <rect fill="#aaaaaa" width="10" height="10" />
+      <circle cx="7" cy="2" r="2" />
+      <circle cx="2" cy="7" r="2" />
+    </pattern>
+    <pattern id="btm-pattern" width="10" height="10" patternUnits="userSpaceOnUse">
+      <rect fill="#FFB8C5" width="10" height="10" />
+      <line x1="5" y1="0" x2="0" y2="10" />
+      <line x1="5" y1="10" x2="10" y2="0" />
+    </pattern>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse">
+      <polygon points="0,0 10,5 0,10" style="fill: context-fill; stroke: context-stroke" />
+    </marker>    
+  </defs>
+  <style>
+    rect,
+    line,
+    polygon {
+      stroke: #111;
+      stroke-width: 1;
+    }
+    pattern rect {
+      stroke: none;
+    }
+    pattern line,
+    pattern circle {
+      stroke: #111;
+      stroke-width: 0.5;
+    }
+    pattern circle {
+      fill: none;
+    }
+    .top { fill: url(#top-pattern); }
+    .plate { fill: url(#plate-pattern); }
+    .foam-p { fill: url(#foam-p-pattern); }
+    .pcb { fill: url(#pcb-pattern); }
+    .foam-b { fill: url(#foam-b-pattern); }
+    .btm { fill: url(#btm-pattern); }
+    .poron1 { fill: url(#foam-b-pattern); }
+
+    text {
+      font-family: Arial, sans-serif;
+      font-size: 12px;
+      text-anchor: middle;
+      dominant-baseline: middle;
+      fill: #111;
+      stroke: #fff;
+      stroke-width: 2; 
+      paint-order: stroke fill;
+    }
+    .label {
+      font-weight: 700;
+    }
+    .dim {
+      font-weight: 400;
+      text-anchor: start;
+    }
+    .red {
+      stroke: red;
+      fill: red;
+    }
+    text.red {
+      stroke: #fff;
+    }
+    .small {
+      font-size: 9px;
+    }
+  </style>
+  <rect class="top"    x="200" y="0"   width="100" height="75" />
+  <rect class="plate"  x="0"   y="75"  width="250" height="15" />
+  <rect class="foam-p" x="0"   y="90"  width="200" height="35" />
+  <rect class="pcb"    x="0"   y="125" width="200" height="16" />
+  <!-- <rect class="foam-b" x="0"   y="140" width="200" height="35" /> -->
+  <polygon class="foam-b" points="0,140 200,140 200,165 150,165 150,175 0,175" />
+  <rect class="btm"    x="0"   y="175" width="300" height="14" />
+  <rect class="poron1" x="210" y="90"  width="40"  height="18" rx="2" />
+
+  <text class="label" x="250" y="37.5">Top</text>
+  <text class="label" x="100" y="82.5">Plate</text>
+  <text class="label" x="100" y="107.5">Foam</text>
+  <text class="label" x="100" y="133">PCB</text>
+  <text class="label" x="100" y="157.5">Foam</text>
+  <text class="label red small" x="230" y="99">PORON</text>
+
+  <line x1="305" x2="330" y1="0"   y2="0" />
+  <line x1="305" x2="330" y1="75"  y2="75" />
+  <line x1="305" x2="330" y1="90"  y2="90" />
+  <line x1="305" x2="330" y1="125" y2="125" />
+  <line x1="305" x2="330" y1="140" y2="140" />
+  <line x1="305" x2="330" y1="175" y2="175" />
+  <line x1="320" x2="320" y1="0"   y2="75"  marker-end="url(#arrow)" marker-start="url(#arrow)" />
+  <line x1="320" x2="320" y1="75"  y2="90"  marker-end="url(#arrow)" marker-start="url(#arrow)" />
+  <line x1="320" x2="320" y1="90"  y2="125" marker-end="url(#arrow)" marker-start="url(#arrow)" />
+  <line x1="320" x2="320" y1="125" y2="140" marker-end="url(#arrow)" marker-start="url(#arrow)" />
+  <line x1="320" x2="320" y1="140" y2="175" marker-end="url(#arrow)" marker-start="url(#arrow)" />
+  <text class="dim" x="325" y="37.5">7.5 mm</text>
+  <text class="dim" x="325" y="82.2">1.5 mm</text>
+  <text class="dim" x="325" y="107.7">3.5 mm</text>
+  <text class="dim" x="325" y="133">1.6 mm</text>
+  <text class="dim" x="325" y="157.5">2.5 - 3.5* mm</text>
+
+  <line class="red" x1="255" x2="280" y1="90"  y2="90" />
+  <line class="red" x1="255" x2="280" y1="108" y2="108" />
+  <line class="red" x1="270" x2="270" y1="90"  y2="108" marker-end="url(#arrow)" marker-start="url(#arrow)" />
+  <text class="dim red" x="275" y="99">1.8 mm</text>
+
+</svg>
