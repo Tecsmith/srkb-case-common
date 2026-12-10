@@ -1,0 +1,168 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="885" viewBox="0 0 1040 885" role="img" aria-labelledby="title desc">
+    <title id="title">ISO 14580 screw sizes</title>
+    <desc id="desc">Head dimensions, clearance holes, and tap drill sizes for ISO 14580 screws from M2 to M8.</desc>
+    <rect width="1040" height="885" fill="#fff"/>
+    <style>text{font-family:Arial,Helvetica,sans-serif;fill:#17242c}.title{font-size:30px;font-weight:700}.sub{font-size:15px;fill:#52636c}.group{font-size:15px;font-weight:700;fill:#fff}.header{font-size:14px;font-weight:700}.value{font-size:17px;font-weight:600}.inch{font-size:12px;fill:#52636c}.note{font-size:13px;fill:#52636c}</style>
+    <text x="30" y="48" class="title">ISO 14580 SCREW SIZES</text>
+    <text x="30" y="76" class="sub">Coarse thread • Dimensions in mm (inch)</text>
+    <rect x="30" y="100" width="980" height="42" fill="#253e49"/>
+    <text x="75" y="127" text-anchor="middle" class="group">Size</text>
+    <text x="160" y="127" text-anchor="middle" class="group">Pitch</text>
+    <text x="295" y="127" text-anchor="middle" class="group">Head height</text>
+    <text x="475" y="127" text-anchor="middle" class="group">Head diameter</text>
+    <text x="735" y="127" text-anchor="middle" class="group">Clearance hole</text>
+    <text x="965" y="127" text-anchor="middle" class="group">Tap drill</text>
+    <rect x="30" y="142" width="980" height="38" fill="#e8eef0"/>
+    <text x="75" y="166" text-anchor="middle" class="header"/>
+    <text x="160" y="166" text-anchor="middle" class="header">mm</text>
+    <text x="250" y="166" text-anchor="middle" class="header">Min</text>
+    <text x="340" y="166" text-anchor="middle" class="header">Max</text>
+    <text x="430" y="166" text-anchor="middle" class="header">Min</text>
+    <text x="520" y="166" text-anchor="middle" class="header">Max</text>
+    <text x="625" y="166" text-anchor="middle" class="header">Close</text>
+    <text x="735" y="166" text-anchor="middle" class="header">Normal</text>
+    <text x="845" y="166" text-anchor="middle" class="header">Loose</text>
+    <text x="965" y="166" text-anchor="middle" class="header">mm (inch)</text>
+    <path d="M30 100H1010V588H30Z M120 100V588 M200 100V588 M390 100V588 M570 100V588 M900 100V588" fill="none" stroke="#c4d0d4"/>
+    <text x="30" y="617" class="note">Head dimensions: ISO 14580:2011, hexalobular socket cheese head screws.</text>
+    <text x="30" y="639" class="note">Clearance: close / normal / loose are ISO 273 fine / medium / coarse nominal hole diameters.</text>
+    <text x="30" y="661" class="note">ISO 14580 starts at M2. M3.5 is a non-preferred size. Tap drills are for cutting threads.</text>
+    <text x="30" y="683" class="note">Inch values are decimal conversions, not named inch drill sizes.</text>
+    <g transform="translate(30 711)" stroke="#253e49" stroke-width="2" fill="none">
+        <rect x="30" y="30" width="68" height="90" rx="3"/>
+        <path d="M98 47H360V103H98 M360 47L368 53V97L360 103 M30 60H52L59 75L52 90H30"/>
+        <path d="M30 11V25 M98 11V25 M30 18H98 M30 14L36 18L30 22 M98 14L92 18L98 22"/>
+        <path d="M8 30H25 M8 120H25 M14 30V120 M10 30L14 36L18 30 M10 120L14 114L18 120"/>
+        <path d="M165 103V128 M200 103V128 M165 122H200 M165 118L171 122L165 126 M200 118L194 122L200 126"/>
+        <path d="M120 47l15 56 M155 47l15 56 M190 47l15 56 M225 47l15 56 M260 47l15 56 M295 47l15 56 M330 47l15 56" stroke="#879ba3" stroke-width="1"/>
+        <circle cx="490" cy="75" r="45"/>
+        <path d="M490 52 C494 52 495 58 499 59 C503 61 508 58 510 62 C512 66 507 70 507 75 C507 80 512 84 510 88 C508 92 503 89 499 91 C495 92 494 98 490 98 C486 98 485 92 481 91 C477 89 472 92 470 88 C468 84 473 80 473 75 C473 70 468 66 470 62 C472 58 477 61 481 59 C485 58 486 52 490 52 Z"/>
+        <path d="M445 132V146 M535 132V146 M445 140H535 M445 136L451 140L445 144 M535 136L529 140L535 144"/>
+    </g>
+    <text x="94" y="716" text-anchor="middle" class="note">Head height</text>
+    <text x="212" y="852" text-anchor="middle" class="note">Pitch</text>
+    <text x="520" y="869" text-anchor="middle" class="note">Head diameter</text>
+    <text x="620" y="762" class="header">Pitch</text>
+    <text x="620" y="785" class="note">Distance between adjacent thread peaks.</text>
+    <text x="620" y="810" class="note">Drawing is schematic and not to scale.</text>
+    <rect x="30" y="180" width="980" height="51" fill="#f4f7f8"/>
+    <text x="75" y="211" text-anchor="middle" class="value">M2</text>
+    <text x="160" y="211" text-anchor="middle" class="value">.40</text>
+    <text x="250" y="211" text-anchor="middle" class="value">1.41</text>
+    <text x="340" y="211" text-anchor="middle" class="value">1.55</text>
+    <text x="430" y="211" text-anchor="middle" class="value">3.62</text>
+    <text x="520" y="211" text-anchor="middle" class="value">3.80</text>
+    <text x="625" y="201" text-anchor="middle" class="value">2.2</text>
+    <text x="625" y="220" text-anchor="middle" class="inch">(0.0866)</text>
+    <text x="735" y="201" text-anchor="middle" class="value">2.4</text>
+    <text x="735" y="220" text-anchor="middle" class="inch">(0.0945)</text>
+    <text x="845" y="201" text-anchor="middle" class="value">2.6</text>
+    <text x="845" y="220" text-anchor="middle" class="inch">(0.1024)</text>
+    <text x="965" y="201" text-anchor="middle" class="value">1.60</text>
+    <text x="965" y="220" text-anchor="middle" class="inch">(0.0630)</text>
+    <rect x="30" y="231" width="980" height="51" fill="#ffffff"/>
+    <text x="75" y="262" text-anchor="middle" class="value">M2.5</text>
+    <text x="160" y="262" text-anchor="middle" class="value">.45</text>
+    <text x="250" y="262" text-anchor="middle" class="value">1.71</text>
+    <text x="340" y="262" text-anchor="middle" class="value">1.85</text>
+    <text x="430" y="262" text-anchor="middle" class="value">4.32</text>
+    <text x="520" y="262" text-anchor="middle" class="value">4.50</text>
+    <text x="625" y="252" text-anchor="middle" class="value">2.7</text>
+    <text x="625" y="271" text-anchor="middle" class="inch">(0.1063)</text>
+    <text x="735" y="252" text-anchor="middle" class="value">2.9</text>
+    <text x="735" y="271" text-anchor="middle" class="inch">(0.1142)</text>
+    <text x="845" y="252" text-anchor="middle" class="value">3.1</text>
+    <text x="845" y="271" text-anchor="middle" class="inch">(0.1220)</text>
+    <text x="965" y="252" text-anchor="middle" class="value">2.05</text>
+    <text x="965" y="271" text-anchor="middle" class="inch">(0.0807)</text>
+    <rect x="30" y="282" width="980" height="51" fill="#f4f7f8"/>
+    <text x="75" y="313" text-anchor="middle" class="value">M3</text>
+    <text x="160" y="313" text-anchor="middle" class="value">.50</text>
+    <text x="250" y="313" text-anchor="middle" class="value">2.26</text>
+    <text x="340" y="313" text-anchor="middle" class="value">2.40</text>
+    <text x="430" y="313" text-anchor="middle" class="value">5.32</text>
+    <text x="520" y="313" text-anchor="middle" class="value">5.50</text>
+    <text x="625" y="303" text-anchor="middle" class="value">3.2</text>
+    <text x="625" y="322" text-anchor="middle" class="inch">(0.1260)</text>
+    <text x="735" y="303" text-anchor="middle" class="value">3.4</text>
+    <text x="735" y="322" text-anchor="middle" class="inch">(0.1339)</text>
+    <text x="845" y="303" text-anchor="middle" class="value">3.6</text>
+    <text x="845" y="322" text-anchor="middle" class="inch">(0.1417)</text>
+    <text x="965" y="303" text-anchor="middle" class="value">2.50</text>
+    <text x="965" y="322" text-anchor="middle" class="inch">(0.0984)</text>
+    <rect x="30" y="333" width="980" height="51" fill="#ffffff"/>
+    <text x="75" y="364" text-anchor="middle" class="value">M3.5</text>
+    <text x="160" y="364" text-anchor="middle" class="value">.60</text>
+    <text x="250" y="364" text-anchor="middle" class="value">2.46</text>
+    <text x="340" y="364" text-anchor="middle" class="value">2.60</text>
+    <text x="430" y="364" text-anchor="middle" class="value">5.82</text>
+    <text x="520" y="364" text-anchor="middle" class="value">6.00</text>
+    <text x="625" y="354" text-anchor="middle" class="value">3.7</text>
+    <text x="625" y="373" text-anchor="middle" class="inch">(0.1457)</text>
+    <text x="735" y="354" text-anchor="middle" class="value">3.9</text>
+    <text x="735" y="373" text-anchor="middle" class="inch">(0.1535)</text>
+    <text x="845" y="354" text-anchor="middle" class="value">4.2</text>
+    <text x="845" y="373" text-anchor="middle" class="inch">(0.1654)</text>
+    <text x="965" y="354" text-anchor="middle" class="value">2.90</text>
+    <text x="965" y="373" text-anchor="middle" class="inch">(0.1142)</text>
+    <rect x="30" y="384" width="980" height="51" fill="#f4f7f8"/>
+    <text x="75" y="415" text-anchor="middle" class="value">M4</text>
+    <text x="160" y="415" text-anchor="middle" class="value">.70</text>
+    <text x="250" y="415" text-anchor="middle" class="value">2.92</text>
+    <text x="340" y="415" text-anchor="middle" class="value">3.10</text>
+    <text x="430" y="415" text-anchor="middle" class="value">6.78</text>
+    <text x="520" y="415" text-anchor="middle" class="value">7.00</text>
+    <text x="625" y="405" text-anchor="middle" class="value">4.3</text>
+    <text x="625" y="424" text-anchor="middle" class="inch">(0.1693)</text>
+    <text x="735" y="405" text-anchor="middle" class="value">4.5</text>
+    <text x="735" y="424" text-anchor="middle" class="inch">(0.1772)</text>
+    <text x="845" y="405" text-anchor="middle" class="value">4.8</text>
+    <text x="845" y="424" text-anchor="middle" class="inch">(0.1890)</text>
+    <text x="965" y="405" text-anchor="middle" class="value">3.30</text>
+    <text x="965" y="424" text-anchor="middle" class="inch">(0.1299)</text>
+    <rect x="30" y="435" width="980" height="51" fill="#ffffff"/>
+    <text x="75" y="466" text-anchor="middle" class="value">M5</text>
+    <text x="160" y="466" text-anchor="middle" class="value">.80</text>
+    <text x="250" y="466" text-anchor="middle" class="value">3.47</text>
+    <text x="340" y="466" text-anchor="middle" class="value">3.65</text>
+    <text x="430" y="466" text-anchor="middle" class="value">8.28</text>
+    <text x="520" y="466" text-anchor="middle" class="value">8.50</text>
+    <text x="625" y="456" text-anchor="middle" class="value">5.3</text>
+    <text x="625" y="475" text-anchor="middle" class="inch">(0.2087)</text>
+    <text x="735" y="456" text-anchor="middle" class="value">5.5</text>
+    <text x="735" y="475" text-anchor="middle" class="inch">(0.2165)</text>
+    <text x="845" y="456" text-anchor="middle" class="value">5.8</text>
+    <text x="845" y="475" text-anchor="middle" class="inch">(0.2283)</text>
+    <text x="965" y="456" text-anchor="middle" class="value">4.20</text>
+    <text x="965" y="475" text-anchor="middle" class="inch">(0.1654)</text>
+    <rect x="30" y="486" width="980" height="51" fill="#f4f7f8"/>
+    <text x="75" y="517" text-anchor="middle" class="value">M6</text>
+    <text x="160" y="517" text-anchor="middle" class="value">1.00</text>
+    <text x="250" y="517" text-anchor="middle" class="value">4.10</text>
+    <text x="340" y="517" text-anchor="middle" class="value">4.40</text>
+    <text x="430" y="517" text-anchor="middle" class="value">9.78</text>
+    <text x="520" y="517" text-anchor="middle" class="value">10.00</text>
+    <text x="625" y="507" text-anchor="middle" class="value">6.4</text>
+    <text x="625" y="526" text-anchor="middle" class="inch">(0.2520)</text>
+    <text x="735" y="507" text-anchor="middle" class="value">6.6</text>
+    <text x="735" y="526" text-anchor="middle" class="inch">(0.2598)</text>
+    <text x="845" y="507" text-anchor="middle" class="value">7.0</text>
+    <text x="845" y="526" text-anchor="middle" class="inch">(0.2756)</text>
+    <text x="965" y="507" text-anchor="middle" class="value">5.00</text>
+    <text x="965" y="526" text-anchor="middle" class="inch">(0.1969)</text>
+    <rect x="30" y="537" width="980" height="51" fill="#ffffff"/>
+    <text x="75" y="568" text-anchor="middle" class="value">M8</text>
+    <text x="160" y="568" text-anchor="middle" class="value">1.25</text>
+    <text x="250" y="568" text-anchor="middle" class="value">5.50</text>
+    <text x="340" y="568" text-anchor="middle" class="value">5.80</text>
+    <text x="430" y="568" text-anchor="middle" class="value">12.73</text>
+    <text x="520" y="568" text-anchor="middle" class="value">13.00</text>
+    <text x="625" y="558" text-anchor="middle" class="value">8.4</text>
+    <text x="625" y="577" text-anchor="middle" class="inch">(0.3307)</text>
+    <text x="735" y="558" text-anchor="middle" class="value">9.0</text>
+    <text x="735" y="577" text-anchor="middle" class="inch">(0.3543)</text>
+    <text x="845" y="558" text-anchor="middle" class="value">10.0</text>
+    <text x="845" y="577" text-anchor="middle" class="inch">(0.3937)</text>
+    <text x="965" y="558" text-anchor="middle" class="value">6.80</text>
+    <text x="965" y="577" text-anchor="middle" class="inch">(0.2677)</text>
+</svg>
